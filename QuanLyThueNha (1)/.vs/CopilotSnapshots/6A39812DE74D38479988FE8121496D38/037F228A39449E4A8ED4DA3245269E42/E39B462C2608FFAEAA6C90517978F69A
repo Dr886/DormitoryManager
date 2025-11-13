@@ -1,0 +1,393 @@
+﻿namespace QuanLyThueNha
+{
+    partial class Quan_Ly_Thanh_Toan
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.Sua_TT = new System.Windows.Forms.Button();
+            this.HanhDong_TT = new System.Windows.Forms.TextBox();
+            this.TrangThai_TT = new System.Windows.Forms.TextBox();
+            this.TongThu_TT = new System.Windows.Forms.TextBox();
+            this.Phong_TT = new System.Windows.Forms.TextBox();
+            this.Xoa_TT = new System.Windows.Forms.Button();
+            this.Them_TT = new System.Windows.Forms.Button();
+            this.TimKiem_TT = new System.Windows.Forms.Button();
+            this.textBox5 = new System.Windows.Forms.TextBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.bT_CaiDat_TT = new System.Windows.Forms.Button();
+            this.bT_BaoCao_TT = new System.Windows.Forms.Button();
+            this.bT_BaoTri_TT = new System.Windows.Forms.Button();
+            this.bT_ThanhToan_TT = new System.Windows.Forms.Button();
+            this.bT_TaiChinh_TT = new System.Windows.Forms.Button();
+            this.bTQL_HopDong_TT = new System.Windows.Forms.Button();
+            this.bTQL_NguoiThue_TT = new System.Windows.Forms.Button();
+            this.bTQuanLyPhong_TT = new System.Windows.Forms.Button();
+            this.bT_TongQuan_TT = new System.Windows.Forms.Button();
+            this.panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.panel1.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // Sua_TT
+            // 
+            this.Sua_TT.Location = new System.Drawing.Point(729, 36);
+            this.Sua_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Sua_TT.Name = "Sua_TT";
+            this.Sua_TT.Size = new System.Drawing.Size(90, 60);
+            this.Sua_TT.TabIndex = 42;
+            this.Sua_TT.Text = "Sua";
+            this.Sua_TT.UseVisualStyleBackColor = true;
+            // 
+            // HanhDong_TT
+            // 
+            this.HanhDong_TT.Location = new System.Drawing.Point(885, 398);
+            this.HanhDong_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.HanhDong_TT.Name = "HanhDong_TT";
+            this.HanhDong_TT.Size = new System.Drawing.Size(169, 26);
+            this.HanhDong_TT.TabIndex = 41;
+            // 
+            // TrangThai_TT
+            // 
+            this.TrangThai_TT.Location = new System.Drawing.Point(885, 295);
+            this.TrangThai_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.TrangThai_TT.Name = "TrangThai_TT";
+            this.TrangThai_TT.Size = new System.Drawing.Size(169, 26);
+            this.TrangThai_TT.TabIndex = 40;
+            // 
+            // TongThu_TT
+            // 
+            this.TongThu_TT.Location = new System.Drawing.Point(885, 194);
+            this.TongThu_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.TongThu_TT.Name = "TongThu_TT";
+            this.TongThu_TT.Size = new System.Drawing.Size(169, 26);
+            this.TongThu_TT.TabIndex = 39;
+            // 
+            // Phong_TT
+            // 
+            this.Phong_TT.Location = new System.Drawing.Point(885, 112);
+            this.Phong_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Phong_TT.Name = "Phong_TT";
+            this.Phong_TT.Size = new System.Drawing.Size(169, 26);
+            this.Phong_TT.TabIndex = 38;
+            // 
+            // Xoa_TT
+            // 
+            this.Xoa_TT.Location = new System.Drawing.Point(633, 36);
+            this.Xoa_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Xoa_TT.Name = "Xoa_TT";
+            this.Xoa_TT.Size = new System.Drawing.Size(90, 60);
+            this.Xoa_TT.TabIndex = 37;
+            this.Xoa_TT.Text = "Xóa";
+            this.Xoa_TT.UseVisualStyleBackColor = true;
+            // 
+            // Them_TT
+            // 
+            this.Them_TT.Location = new System.Drawing.Point(525, 36);
+            this.Them_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Them_TT.Name = "Them_TT";
+            this.Them_TT.Size = new System.Drawing.Size(90, 60);
+            this.Them_TT.TabIndex = 36;
+            this.Them_TT.Text = "Thêm";
+            this.Them_TT.UseVisualStyleBackColor = true;
+            // 
+            // TimKiem_TT
+            // 
+            this.TimKiem_TT.Location = new System.Drawing.Point(414, 35);
+            this.TimKiem_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.TimKiem_TT.Name = "TimKiem_TT";
+            this.TimKiem_TT.Size = new System.Drawing.Size(90, 60);
+            this.TimKiem_TT.TabIndex = 34;
+            this.TimKiem_TT.Text = "Tìm kiếm";
+            this.TimKiem_TT.UseVisualStyleBackColor = true;
+            // 
+            // textBox5
+            // 
+            this.textBox5.Location = new System.Drawing.Point(220, 52);
+            this.textBox5.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.textBox5.Name = "textBox5";
+            this.textBox5.Size = new System.Drawing.Size(169, 26);
+            this.textBox5.TabIndex = 35;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(801, 401);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(88, 20);
+            this.label4.TabIndex = 33;
+            this.label4.Text = "Hành động";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(801, 302);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(80, 20);
+            this.label3.TabIndex = 32;
+            this.label3.Text = "Trạng thái";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(801, 201);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(72, 20);
+            this.label2.TabIndex = 31;
+            this.label2.Text = "Tổng thu";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(801, 120);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(55, 20);
+            this.label1.TabIndex = 30;
+            this.label1.Text = "Phòng";
+            // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.dataGridView1);
+            this.panel2.Location = new System.Drawing.Point(220, 108);
+            this.panel2.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(552, 475);
+            this.panel2.TabIndex = 29;
+            // 
+            // dataGridView1
+            // 
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Location = new System.Drawing.Point(7, 5);
+            this.dataGridView1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.RowHeadersWidth = 51;
+            this.dataGridView1.RowTemplate.Height = 24;
+            this.dataGridView1.Size = new System.Drawing.Size(542, 466);
+            this.dataGridView1.TabIndex = 0;
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.bT_CaiDat_TT);
+            this.panel1.Controls.Add(this.bT_BaoCao_TT);
+            this.panel1.Controls.Add(this.bT_BaoTri_TT);
+            this.panel1.Controls.Add(this.bT_ThanhToan_TT);
+            this.panel1.Controls.Add(this.bT_TaiChinh_TT);
+            this.panel1.Controls.Add(this.bTQL_HopDong_TT);
+            this.panel1.Controls.Add(this.bTQL_NguoiThue_TT);
+            this.panel1.Controls.Add(this.bTQuanLyPhong_TT);
+            this.panel1.Controls.Add(this.bT_TongQuan_TT);
+            this.panel1.Location = new System.Drawing.Point(19, 15);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(195, 602);
+            this.panel1.TabIndex = 28;
+            // 
+            // bT_CaiDat_TT
+            // 
+            this.bT_CaiDat_TT.Location = new System.Drawing.Point(17, 546);
+            this.bT_CaiDat_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bT_CaiDat_TT.Name = "bT_CaiDat_TT";
+            this.bT_CaiDat_TT.Size = new System.Drawing.Size(162, 29);
+            this.bT_CaiDat_TT.TabIndex = 8;
+            this.bT_CaiDat_TT.Text = "Cài đặt";
+            this.bT_CaiDat_TT.UseVisualStyleBackColor = true;
+            // 
+            // bT_BaoCao_TT
+            // 
+            this.bT_BaoCao_TT.Location = new System.Drawing.Point(17, 482);
+            this.bT_BaoCao_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bT_BaoCao_TT.Name = "bT_BaoCao_TT";
+            this.bT_BaoCao_TT.Size = new System.Drawing.Size(162, 29);
+            this.bT_BaoCao_TT.TabIndex = 7;
+            this.bT_BaoCao_TT.Text = "Báo cáo";
+            this.bT_BaoCao_TT.UseVisualStyleBackColor = true;
+            // 
+            // bT_BaoTri_TT
+            // 
+            this.bT_BaoTri_TT.Location = new System.Drawing.Point(17, 415);
+            this.bT_BaoTri_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bT_BaoTri_TT.Name = "bT_BaoTri_TT";
+            this.bT_BaoTri_TT.Size = new System.Drawing.Size(162, 29);
+            this.bT_BaoTri_TT.TabIndex = 6;
+            this.bT_BaoTri_TT.Text = "Quản lý Bảo trì";
+            this.bT_BaoTri_TT.UseVisualStyleBackColor = true;
+            // 
+            // bT_ThanhToan_TT
+            // 
+            this.bT_ThanhToan_TT.Location = new System.Drawing.Point(17, 342);
+            this.bT_ThanhToan_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bT_ThanhToan_TT.Name = "bT_ThanhToan_TT";
+            this.bT_ThanhToan_TT.Size = new System.Drawing.Size(162, 29);
+            this.bT_ThanhToan_TT.TabIndex = 5;
+            this.bT_ThanhToan_TT.Text = "Quản lý Thanh toán";
+            this.bT_ThanhToan_TT.UseVisualStyleBackColor = true;
+            // 
+            // bT_TaiChinh_TT
+            // 
+            this.bT_TaiChinh_TT.Location = new System.Drawing.Point(17, 274);
+            this.bT_TaiChinh_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bT_TaiChinh_TT.Name = "bT_TaiChinh_TT";
+            this.bT_TaiChinh_TT.Size = new System.Drawing.Size(162, 29);
+            this.bT_TaiChinh_TT.TabIndex = 4;
+            this.bT_TaiChinh_TT.Text = "Quản lý Tài chính";
+            this.bT_TaiChinh_TT.UseVisualStyleBackColor = true;
+            // 
+            // bTQL_HopDong_TT
+            // 
+            this.bTQL_HopDong_TT.Location = new System.Drawing.Point(17, 208);
+            this.bTQL_HopDong_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bTQL_HopDong_TT.Name = "bTQL_HopDong_TT";
+            this.bTQL_HopDong_TT.Size = new System.Drawing.Size(162, 29);
+            this.bTQL_HopDong_TT.TabIndex = 3;
+            this.bTQL_HopDong_TT.Text = "Quản lý Hợp đồng";
+            this.bTQL_HopDong_TT.UseVisualStyleBackColor = true;
+            // 
+            // bTQL_NguoiThue_TT
+            // 
+            this.bTQL_NguoiThue_TT.Location = new System.Drawing.Point(17, 144);
+            this.bTQL_NguoiThue_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bTQL_NguoiThue_TT.Name = "bTQL_NguoiThue_TT";
+            this.bTQL_NguoiThue_TT.Size = new System.Drawing.Size(162, 29);
+            this.bTQL_NguoiThue_TT.TabIndex = 2;
+            this.bTQL_NguoiThue_TT.Text = "Quản lý Người thuê";
+            this.bTQL_NguoiThue_TT.UseVisualStyleBackColor = true;
+            // 
+            // bTQuanLyPhong_TT
+            // 
+            this.bTQuanLyPhong_TT.Location = new System.Drawing.Point(17, 78);
+            this.bTQuanLyPhong_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bTQuanLyPhong_TT.Name = "bTQuanLyPhong_TT";
+            this.bTQuanLyPhong_TT.Size = new System.Drawing.Size(162, 29);
+            this.bTQuanLyPhong_TT.TabIndex = 1;
+            this.bTQuanLyPhong_TT.Text = "Quản lý Phòng";
+            this.bTQuanLyPhong_TT.UseVisualStyleBackColor = true;
+            // 
+            // bT_TongQuan_TT
+            // 
+            this.bT_TongQuan_TT.Location = new System.Drawing.Point(17, 18);
+            this.bT_TongQuan_TT.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.bT_TongQuan_TT.Name = "bT_TongQuan_TT";
+            this.bT_TongQuan_TT.Size = new System.Drawing.Size(162, 29);
+            this.bT_TongQuan_TT.TabIndex = 0;
+            this.bT_TongQuan_TT.Text = "Tổng quan";
+            this.bT_TongQuan_TT.UseVisualStyleBackColor = true;
+            // 
+            // Quan_Ly_Thanh_Toan
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1069, 642);
+            this.Controls.Add(this.Sua_TT);
+            this.Controls.Add(this.HanhDong_TT);
+            this.Controls.Add(this.TrangThai_TT);
+            this.Controls.Add(this.TongThu_TT);
+            this.Controls.Add(this.Phong_TT);
+            this.Controls.Add(this.Xoa_TT);
+            this.Controls.Add(this.Them_TT);
+            this.Controls.Add(this.TimKiem_TT);
+            this.Controls.Add(this.textBox5);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.panel2);
+            this.Controls.Add(this.panel1);
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Name = "Quan_Ly_Thanh_Toan";
+            this.Text = "Quan_Ly_Thanh_Toan";
+            this.panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.panel1.ResumeLayout(false);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+            // Thêm màu cho các control giống Quan Ly Tai Chinh - Chi
+            this.HanhDong_TT.BackColor = System.Drawing.Color.Lavender;
+            this.TrangThai_TT.BackColor = System.Drawing.Color.Lavender;
+            this.TongThu_TT.BackColor = System.Drawing.Color.Lavender;
+            this.Phong_TT.BackColor = System.Drawing.Color.Lavender;
+            this.textBox5.BackColor = System.Drawing.Color.Lavender;
+
+            this.Sua_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.Xoa_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.Them_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.TimKiem_TT.BackColor = System.Drawing.Color.LightSteelBlue;
+
+            this.label1.ForeColor = System.Drawing.Color.DarkSlateGray;
+            this.label2.ForeColor = System.Drawing.Color.DarkSlateGray;
+            this.label3.ForeColor = System.Drawing.Color.DarkSlateGray;
+            this.label4.ForeColor = System.Drawing.Color.DarkSlateGray;
+
+            this.panel1.BackColor = System.Drawing.Color.LightCyan;
+            this.panel2.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.WhiteSmoke;
+
+            this.bT_CaiDat_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bT_BaoCao_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bT_BaoTri_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bT_ThanhToan_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bT_TaiChinh_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bTQL_HopDong_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bTQL_NguoiThue_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bTQuanLyPhong_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.bT_TongQuan_TT.BackColor = System.Drawing.Color.LightSkyBlue;
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Button Sua_TT;
+        private System.Windows.Forms.TextBox HanhDong_TT;
+        private System.Windows.Forms.TextBox TrangThai_TT;
+        private System.Windows.Forms.TextBox TongThu_TT;
+        private System.Windows.Forms.TextBox Phong_TT;
+        private System.Windows.Forms.Button Xoa_TT;
+        private System.Windows.Forms.Button Them_TT;
+        private System.Windows.Forms.Button TimKiem_TT;
+        private System.Windows.Forms.TextBox textBox5;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Button bT_CaiDat_TT;
+        private System.Windows.Forms.Button bT_BaoCao_TT;
+        private System.Windows.Forms.Button bT_BaoTri_TT;
+        private System.Windows.Forms.Button bT_ThanhToan_TT;
+        private System.Windows.Forms.Button bT_TaiChinh_TT;
+        private System.Windows.Forms.Button bTQL_HopDong_TT;
+        private System.Windows.Forms.Button bTQL_NguoiThue_TT;
+        private System.Windows.Forms.Button bTQuanLyPhong_TT;
+        private System.Windows.Forms.Button bT_TongQuan_TT;
+        private System.Windows.Forms.DataGridView dataGridView1;
+    }
+}

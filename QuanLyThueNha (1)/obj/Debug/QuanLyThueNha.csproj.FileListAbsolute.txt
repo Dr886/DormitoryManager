@@ -1,0 +1,159 @@
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\bin\Debug\QuanLyThueNha.exe.config
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\bin\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\bin\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.Form1.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.Tong_Quan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\obj\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\Downloads\QuanLyThueNha\bin\Debug\QuanLyThueNha.exe.config
+C:\Users\Admin\Downloads\QuanLyThueNha\bin\Debug\QuanLyThueNha.exe
+C:\Users\Admin\Downloads\QuanLyThueNha\bin\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Cai_Dat.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\Quanlythuenha.Form1.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh___Chi.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.exe
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.exe.config
+C:\Users\Admin\Downloads\QuanLyThueNha\obj\Debug\QuanLyThueNha.TongQuan.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe.config
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.pdb
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe.config
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.CaiDat.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\Quanlythuenha.Form1.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh___Chi.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.TongQuan.resources
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe
+C:\Users\DELL\Downloads\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.pdb
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe.config
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.pdb
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe.config
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.CaiDat.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\Quanlythuenha.Form1.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh___Chi.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.TongQuan.resources
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe
+D:\CNPM\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.CaiDat.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\Quanlythuenha.Form1.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.TongQuan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe.config
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe.config
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.CaiDat.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.TongQuan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_OLD\QuanLyThueNha (1)\obj\Debug\Quanlythuenha.DangNhap.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe.config
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.pdb
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.CaiDat.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\Quanlythuenha.DangNhap.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.TongQuan.resources
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe
+C:\Users\Admin\OneDrive\Máy tính\CNPM-CK\QT2\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.pdb
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe.config
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.exe
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\QuanLyThueNha.pdb
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.AssemblyReference.cache
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe.config
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Bao_Cao.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.CaiDat.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\Quanlythuenha.DangNhap.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Properties.Resources.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Bao_Tri.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Hop_Dong.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Nguoi_Thue.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Phong.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Tai_Chinh.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.Quan_Ly_Thanh_Toan.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.TongQuan.resources
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.GenerateResource.cache
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.csproj.CoreCompileInputs.cache
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.exe
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.pdb
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\Guna.UI2.dll
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyTh.244D94DE.Up2Date
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\Fonts\Montserrat-Italic-VariableFont_wght.ttf
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\Fonts\Montserrat-VariableFont_wght.ttf
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\Fonts\3190-font.ttf
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\bin\Debug\Fonts\Montserrat-Regular.ttf
+D:\QuanLyThueNha_NEW\QuanLyThueNha (1)\obj\Debug\QuanLyThueNha.QLPhong.resources

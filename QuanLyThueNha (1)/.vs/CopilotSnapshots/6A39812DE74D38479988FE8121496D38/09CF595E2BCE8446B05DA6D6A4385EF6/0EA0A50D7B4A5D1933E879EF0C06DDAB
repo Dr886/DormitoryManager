@@ -1,0 +1,348 @@
+﻿namespace QuanLyThueNha
+{
+    partial class Bao_Cao
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.bT_CaiDat_CD = new System.Windows.Forms.Button();
+            this.bT_BaoCao_BC = new System.Windows.Forms.Button();
+            this.bT_BaoTri_BC = new System.Windows.Forms.Button();
+            this.bT_ThanhToan_BC = new System.Windows.Forms.Button();
+            this.bT_TaiChinh_BC = new System.Windows.Forms.Button();
+            this.bTQL_HopDong_BC = new System.Windows.Forms.Button();
+            this.bTQL_NguoiThue_BC = new System.Windows.Forms.Button();
+            this.bTQuanLyPhong_BC = new System.Windows.Forms.Button();
+            this.bT_TongQuan_BC = new System.Windows.Forms.Button();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.tabCon_DoanhThu = new System.Windows.Forms.TabControl();
+            this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.dataGridView2 = new System.Windows.Forms.DataGridView();
+            this.tabPage3 = new System.Windows.Forms.TabPage();
+            this.dataGridView3 = new System.Windows.Forms.DataGridView();
+            this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.dataGridView4 = new System.Windows.Forms.DataGridView();
+            this.tabPage5 = new System.Windows.Forms.TabPage();
+            this.dataGridView5 = new System.Windows.Forms.DataGridView();
+            this.label1 = new System.Windows.Forms.Label();
+            this.buttonPDF = new System.Windows.Forms.Button();
+            this.buttonExcel = new System.Windows.Forms.Button();
+            this.panel1.SuspendLayout();
+            this.panel2.SuspendLayout();
+            this.tabCon_DoanhThu.SuspendLayout();
+            this.tabPage1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.tabPage2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
+            this.tabPage3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView3)).BeginInit();
+            this.tabPage4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView4)).BeginInit();
+            this.tabPage5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView5)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.bT_CaiDat_CD);
+            this.panel1.Controls.Add(this.bT_BaoCao_BC);
+            this.panel1.Controls.Add(this.bT_BaoTri_BC);
+            this.panel1.Controls.Add(this.bT_ThanhToan_BC);
+            this.panel1.Controls.Add(this.bT_TaiChinh_BC);
+            this.panel1.Controls.Add(this.bTQL_HopDong_BC);
+            this.panel1.Controls.Add(this.bTQL_NguoiThue_BC);
+            this.panel1.Controls.Add(this.bTQuanLyPhong_BC);
+            this.panel1.Controls.Add(this.bT_TongQuan_BC);
+            this.panel1.Location = new System.Drawing.Point(12, 12);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(173, 484);
+            this.panel1.TabIndex = 4;
+            // 
+            // bT_CaiDat_CD
+            // 
+            this.bT_CaiDat_CD.Location = new System.Drawing.Point(15, 435);
+            this.bT_CaiDat_CD.Name = "bT_CaiDat_CD";
+            this.bT_CaiDat_CD.Size = new System.Drawing.Size(75, 23);
+            this.bT_CaiDat_CD.TabIndex = 0;
+            this.bT_CaiDat_CD.Text = "Cài đặt";
+            // 
+            // bT_BaoCao_BC
+            // 
+            this.bT_BaoCao_BC.Location = new System.Drawing.Point(15, 381);
+            this.bT_BaoCao_BC.Name = "bT_BaoCao_BC";
+            this.bT_BaoCao_BC.Size = new System.Drawing.Size(75, 23);
+            this.bT_BaoCao_BC.TabIndex = 1;
+            this.bT_BaoCao_BC.Text = "Báo cáo";
+            // 
+            // bT_BaoTri_BC
+            // 
+            this.bT_BaoTri_BC.Location = new System.Drawing.Point(15, 325);
+            this.bT_BaoTri_BC.Name = "bT_BaoTri_BC";
+            this.bT_BaoTri_BC.Size = new System.Drawing.Size(75, 23);
+            this.bT_BaoTri_BC.TabIndex = 2;
+            this.bT_BaoTri_BC.Text = "Quản lý Bảo trì";
+            // 
+            // bT_ThanhToan_BC
+            // 
+            this.bT_ThanhToan_BC.Location = new System.Drawing.Point(15, 267);
+            this.bT_ThanhToan_BC.Name = "bT_ThanhToan_BC";
+            this.bT_ThanhToan_BC.Size = new System.Drawing.Size(75, 23);
+            this.bT_ThanhToan_BC.TabIndex = 3;
+            this.bT_ThanhToan_BC.Text = "Quản lý Thanh toán";
+            this.bT_ThanhToan_BC.Click += new System.EventHandler(this.bT_ThanhToan_TQ_Click);
+            // 
+            // bT_TaiChinh_BC
+            // 
+            this.bT_TaiChinh_BC.Location = new System.Drawing.Point(15, 212);
+            this.bT_TaiChinh_BC.Name = "bT_TaiChinh_BC";
+            this.bT_TaiChinh_BC.Size = new System.Drawing.Size(75, 23);
+            this.bT_TaiChinh_BC.TabIndex = 4;
+            this.bT_TaiChinh_BC.Text = "Quản lý Tài chính";
+            // 
+            // bTQL_HopDong_BC
+            // 
+            this.bTQL_HopDong_BC.Location = new System.Drawing.Point(15, 158);
+            this.bTQL_HopDong_BC.Name = "bTQL_HopDong_BC";
+            this.bTQL_HopDong_BC.Size = new System.Drawing.Size(75, 23);
+            this.bTQL_HopDong_BC.TabIndex = 5;
+            this.bTQL_HopDong_BC.Text = "Quản lý Hợp đồng";
+            // 
+            // bTQL_NguoiThue_BC
+            // 
+            this.bTQL_NguoiThue_BC.Location = new System.Drawing.Point(15, 105);
+            this.bTQL_NguoiThue_BC.Name = "bTQL_NguoiThue_BC";
+            this.bTQL_NguoiThue_BC.Size = new System.Drawing.Size(75, 23);
+            this.bTQL_NguoiThue_BC.TabIndex = 6;
+            this.bTQL_NguoiThue_BC.Text = "Quản lý Người thuê";
+            // 
+            // bTQuanLyPhong_BC
+            // 
+            this.bTQuanLyPhong_BC.Location = new System.Drawing.Point(15, 58);
+            this.bTQuanLyPhong_BC.Name = "bTQuanLyPhong_BC";
+            this.bTQuanLyPhong_BC.Size = new System.Drawing.Size(75, 23);
+            this.bTQuanLyPhong_BC.TabIndex = 7;
+            this.bTQuanLyPhong_BC.Text = "Quản lý Phòng";
+            this.bTQuanLyPhong_BC.Click += new System.EventHandler(this.bTQuanLyPhong_Click);
+            // 
+            // bT_TongQuan_BC
+            // 
+            this.bT_TongQuan_BC.Location = new System.Drawing.Point(15, 12);
+            this.bT_TongQuan_BC.Name = "bT_TongQuan_BC";
+            this.bT_TongQuan_BC.Size = new System.Drawing.Size(75, 23);
+            this.bT_TongQuan_BC.TabIndex = 8;
+            this.bT_TongQuan_BC.Text = "Tổng quan";
+            // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.tabCon_DoanhThu);
+            this.panel2.Location = new System.Drawing.Point(208, 40);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(733, 388);
+            this.panel2.TabIndex = 3;
+            // 
+            // tabCon_DoanhThu
+            // 
+            this.tabCon_DoanhThu.Controls.Add(this.tabPage1);
+            this.tabCon_DoanhThu.Controls.Add(this.tabPage2);
+            this.tabCon_DoanhThu.Controls.Add(this.tabPage3);
+            this.tabCon_DoanhThu.Controls.Add(this.tabPage4);
+            this.tabCon_DoanhThu.Controls.Add(this.tabPage5);
+            this.tabCon_DoanhThu.Location = new System.Drawing.Point(0, 0);
+            this.tabCon_DoanhThu.Name = "tabCon_DoanhThu";
+            this.tabCon_DoanhThu.SelectedIndex = 0;
+            this.tabCon_DoanhThu.Size = new System.Drawing.Size(705, 373);
+            this.tabCon_DoanhThu.TabIndex = 0;
+            // 
+            // tabPage1
+            // 
+            this.tabPage1.Controls.Add(this.dataGridView1);
+            this.tabPage1.Location = new System.Drawing.Point(4, 25);
+            this.tabPage1.Name = "tabPage1";
+            this.tabPage1.Size = new System.Drawing.Size(697, 344);
+            this.tabPage1.TabIndex = 0;
+            this.tabPage1.Text = "Doanh thu tháng";
+            // 
+            // dataGridView1
+            // 
+            this.dataGridView1.ColumnHeadersHeight = 29;
+            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView1.Location = new System.Drawing.Point(0, 0);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.RowHeadersWidth = 51;
+            this.dataGridView1.Size = new System.Drawing.Size(697, 344);
+            this.dataGridView1.TabIndex = 0;
+            this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            // 
+            // tabPage2
+            // 
+            this.tabPage2.Controls.Add(this.dataGridView2);
+            this.tabPage2.Location = new System.Drawing.Point(4, 25);
+            this.tabPage2.Name = "tabPage2";
+            this.tabPage2.Size = new System.Drawing.Size(697, 344);
+            this.tabPage2.TabIndex = 1;
+            this.tabPage2.Text = "Chi phí tháng";
+            // 
+            // dataGridView2
+            // 
+            this.dataGridView2.ColumnHeadersHeight = 29;
+            this.dataGridView2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView2.Location = new System.Drawing.Point(0, 0);
+            this.dataGridView2.Name = "dataGridView2";
+            this.dataGridView2.RowHeadersWidth = 51;
+            this.dataGridView2.Size = new System.Drawing.Size(697, 344);
+            this.dataGridView2.TabIndex = 0;
+            // 
+            // tabPage3
+            // 
+            this.tabPage3.Controls.Add(this.dataGridView3);
+            this.tabPage3.Location = new System.Drawing.Point(4, 25);
+            this.tabPage3.Name = "tabPage3";
+            this.tabPage3.Size = new System.Drawing.Size(697, 344);
+            this.tabPage3.TabIndex = 2;
+            this.tabPage3.Text = "Lợi nhuận tháng";
+            // 
+            // dataGridView3
+            // 
+            this.dataGridView3.ColumnHeadersHeight = 29;
+            this.dataGridView3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView3.Location = new System.Drawing.Point(0, 0);
+            this.dataGridView3.Name = "dataGridView3";
+            this.dataGridView3.RowHeadersWidth = 51;
+            this.dataGridView3.Size = new System.Drawing.Size(697, 344);
+            this.dataGridView3.TabIndex = 0;
+            // 
+            // tabPage4
+            // 
+            this.tabPage4.Controls.Add(this.dataGridView4);
+            this.tabPage4.Location = new System.Drawing.Point(4, 25);
+            this.tabPage4.Name = "tabPage4";
+            this.tabPage4.Size = new System.Drawing.Size(697, 344);
+            this.tabPage4.TabIndex = 3;
+            this.tabPage4.Text = "Tình trạng phòng";
+            // 
+            // dataGridView4
+            // 
+            this.dataGridView4.ColumnHeadersHeight = 29;
+            this.dataGridView4.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView4.Location = new System.Drawing.Point(0, 0);
+            this.dataGridView4.Name = "dataGridView4";
+            this.dataGridView4.RowHeadersWidth = 51;
+            this.dataGridView4.Size = new System.Drawing.Size(697, 344);
+            this.dataGridView4.TabIndex = 0;
+            // 
+            // tabPage5
+            // 
+            this.tabPage5.Controls.Add(this.dataGridView5);
+            this.tabPage5.Location = new System.Drawing.Point(4, 25);
+            this.tabPage5.Name = "tabPage5";
+            this.tabPage5.Size = new System.Drawing.Size(697, 344);
+            this.tabPage5.TabIndex = 4;
+            this.tabPage5.Text = "Công nợ";
+            // 
+            // dataGridView5
+            // 
+            this.dataGridView5.ColumnHeadersHeight = 29;
+            this.dataGridView5.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView5.Location = new System.Drawing.Point(0, 0);
+            this.dataGridView5.Name = "dataGridView5";
+            this.dataGridView5.RowHeadersWidth = 51;
+            this.dataGridView5.Size = new System.Drawing.Size(697, 344);
+            this.dataGridView5.TabIndex = 0;
+            this.dataGridView5.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView5_CellContentClick);
+            // 
+            // label1
+            // 
+            this.label1.Location = new System.Drawing.Point(216, 12);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(100, 23);
+            this.label1.TabIndex = 2;
+            this.label1.Text = "Báo cáo";
+            // 
+            // buttonPDF
+            // 
+            this.buttonPDF.Location = new System.Drawing.Point(277, 453);
+            this.buttonPDF.Name = "buttonPDF";
+            this.buttonPDF.Size = new System.Drawing.Size(75, 23);
+            this.buttonPDF.TabIndex = 1;
+            this.buttonPDF.Text = "File PDF";
+            // 
+            // buttonExcel
+            // 
+            this.buttonExcel.Location = new System.Drawing.Point(763, 447);
+            this.buttonExcel.Name = "buttonExcel";
+            this.buttonExcel.Size = new System.Drawing.Size(75, 23);
+            this.buttonExcel.TabIndex = 0;
+            this.buttonExcel.Text = "File Excel";
+            // 
+            // Bao_Cao
+            // 
+            this.ClientSize = new System.Drawing.Size(953, 530);
+            this.Controls.Add(this.buttonExcel);
+            this.Controls.Add(this.buttonPDF);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.panel2);
+            this.Controls.Add(this.panel1);
+            this.Name = "Bao_Cao";
+            this.Text = "Báo cáo";
+            this.Load += new System.EventHandler(this.Bao_Cao_Load);
+            this.panel1.ResumeLayout(false);
+            this.panel2.ResumeLayout(false);
+            this.tabCon_DoanhThu.ResumeLayout(false);
+            this.tabPage1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.tabPage2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
+            this.tabPage3.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView3)).EndInit();
+            this.tabPage4.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView4)).EndInit();
+            this.tabPage5.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView5)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Button bT_CaiDat_CD;
+        private System.Windows.Forms.Button bT_BaoCao_BC;
+        private System.Windows.Forms.Button bT_BaoTri_BC;
+        private System.Windows.Forms.Button bT_ThanhToan_BC;
+        private System.Windows.Forms.Button bT_TaiChinh_BC;
+        private System.Windows.Forms.Button bTQL_HopDong_BC;
+        private System.Windows.Forms.Button bTQL_NguoiThue_BC;
+        private System.Windows.Forms.Button bTQuanLyPhong_BC;
+        private System.Windows.Forms.Button bT_TongQuan_BC;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button buttonPDF;
+        private System.Windows.Forms.Button buttonExcel;
+        private System.Windows.Forms.TabControl tabCon_DoanhThu;
+        private System.Windows.Forms.TabPage tabPage1;
+        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.TabPage tabPage2;
+        private System.Windows.Forms.DataGridView dataGridView2;
+        private System.Windows.Forms.TabPage tabPage3;
+        private System.Windows.Forms.DataGridView dataGridView3;
+        private System.Windows.Forms.TabPage tabPage4;
+        private System.Windows.Forms.DataGridView dataGridView4;
+        private System.Windows.Forms.TabPage tabPage5;
+        private System.Windows.Forms.DataGridView dataGridView5;
+    }
+}
